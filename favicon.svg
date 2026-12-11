@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" role="img" aria-label="PartyWallSurvey.uk">
+  <rect width="16" height="16" rx="3" fill="#0B1F33"/>
+  <path fill="#244B69" d="M1 7 3.5 2 6 7Z"/>
+  <path fill="#244B69" d="M10 7 12.5 2 15 7Z"/>
+  <path fill="#F8F6F2" d="M1 6.6H6V13H1Z"/>
+  <path fill="#F8F6F2" d="M10 6.6H15V13H10Z"/>
+  <rect x="7" y="3.1" width="2" height="9.9" fill="#D89436"/>
+  <rect x="6.15" y="2.7" width="3.7" height="1.15" fill="#D89436"/>
+  <rect x="6" y="13" width="4" height="1.35" fill="#25755A"/>
+</svg>
